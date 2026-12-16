@@ -1,6 +1,8 @@
 # Changelog
 
 ## vNext
+
+## v0.165.4
 - Updates golang to 1.27.5 and `golang.org/x/net` to v0.64.0
 
 ## v0.165.3
