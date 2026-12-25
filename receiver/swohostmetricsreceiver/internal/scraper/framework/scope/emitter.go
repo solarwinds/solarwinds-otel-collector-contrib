@@ -34,7 +34,7 @@ type Result struct {
 	Error error
 }
 
-// Emitter interface prescribes how scope emitter needs to
+// Emitter interface prescribes how scope emitter needs to be
 // implemented.
 type Emitter interface {
 	// Init initializes scope emitter. Error is returned on
@@ -101,7 +101,7 @@ func (s *emitter) processMetricEmitters() (pmetric.ScopeMetricsSlice, error) {
 	emitWg := new(sync.WaitGroup)
 	emitWg.Add(meCount)
 
-	// Making channel, wide enough for accommodate
+	// Making channel wide enough to accommodate
 	// all emitters
 	rCh := make(chan *metricEmitterEmitResult, meCount)
 
@@ -225,7 +225,7 @@ func (s *emitter) Init() error {
 
 func (s *emitter) checkIfMetricEmittersAreRegistered() error {
 	// Check if at least some metric emitter is registered.
-	// If not, there is no reason to run Init() or even has
+	// If not, there is no reason to run Init() or even have
 	// this emitter created.
 	if len(s.metricEmitters) == 0 {
 		return fmt.Errorf("scope emitter for '%s' is initialized and has no registered metric emitters", s.scopeName)
@@ -249,7 +249,7 @@ func (s *emitter) initializeMetricEmitters() error {
 
 	// Wait until all emitters are initialized.
 	initWg.Wait()
-	// Close channel when all emitents are done.
+	// Close channel when all emitters are done.
 	close(rCh)
 
 	return evaluateInitResults(rCh)
