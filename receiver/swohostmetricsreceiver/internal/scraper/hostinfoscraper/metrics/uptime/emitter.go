@@ -256,7 +256,7 @@ func (e *emitter) constructMetricSlice(
 	if err != nil {
 		return pmetric.NewMetricSlice(),
 			fmt.Errorf(
-				"storing attributes into %v dapapoint failed: %w",
+				"storing attributes into %v datapoint failed: %w",
 				atts,
 				err,
 			)
