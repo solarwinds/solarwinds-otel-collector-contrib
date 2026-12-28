@@ -1,6 +1,7 @@
 # Changelog
 
 ## vNext
+- Bumps `github.com/go-viper/mapstructure/v2` from `v2.5.0` to `v2.6.0` in `solarwindsentityconnector`
 
 ## v0.165.4
 - Updates golang to 1.27.5 and `golang.org/x/net` to v0.64.0
