@@ -1,4 +1,4 @@
-// Copyright 2025 SolarWinds Worldwide, LLC. All rights reserved.
+// Copyright 2026 SolarWinds Worldwide, LLC. All rights reserved.
 //
 // Licensed under the Apache License, Version 2.0 (the "License");
 // you may not use this file except in compliance with the License.
@@ -256,7 +256,7 @@ func (e *emitter) constructMetricSlice(
 	if err != nil {
 		return pmetric.NewMetricSlice(),
 			fmt.Errorf(
-				"storing attributes into %v dapapoint failed: %w",
+				"storing attributes into %v datapoint failed: %w",
 				atts,
 				err,
 			)
